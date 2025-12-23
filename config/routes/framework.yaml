@@ -1,0 +1,12 @@
+# config/routes/framework.yaml
+controllers:
+    resource:
+        path: ../../src/Controller/  # Notez le double ../.. car nous sommes dans config/routes/
+        namespace: App\Controller
+    type: attribute
+
+# Gardez votre configuration d'erreurs en dessous
+when@dev:
+    _errors:
+        resource: '@FrameworkBundle/Resources/config/routing/errors.php'
+        prefix: /_error
